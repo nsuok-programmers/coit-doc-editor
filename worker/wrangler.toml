@@ -1,0 +1,10 @@
+name = "coit-doc-editor-worker"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[vars]
+GITHUB_APP_ID = "YOUR_GITHUB_APP_ID"
+GITHUB_INSTALLATION_ID = "YOUR_GITHUB_INSTALLATION_ID"
+GH_OWNER = "YOUR_GITHUB_USERNAME_OR_ORG"
+DOCS_REPO = "YOUR_DOCS_REPO_NAME"
+ALLOWED_ORIGIN = "https://YOUR_USERNAME.github.io"
