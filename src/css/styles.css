@@ -2,23 +2,20 @@
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
-  /* NSU brand: surfaces with a subtle green tint */
-  --bg:       #0c1410;
-  --surface:  #141d1a;
-  --surface2: #1b2620;
-  --border:   #243530;
-  --border2:  #344d46;
-  /* NSU Green (Pantone 341 — brightened for dark-UI legibility) */
-  --accent:   #00a882;
-  --accent2:  #4dc9a8;
-  /* NSU Light Green (Pantone 375) */
+  /* surfaces with a subtle indigo tint */
+  --bg:       #0c0e17;
+  --surface:  #141726;
+  --surface2: #1b1f33;
+  --border:   #242a45;
+  --border2:  #34395c;
+  --accent:   #4f46e5;
+  --accent2:  #818cf8;
   --success:  #97ca3d;
-  /* NSU Yellow (Pantone 116) */
   --warning:  #ffcf01;
   --danger:   #f75050;
-  --text:     #e6edeb;
-  --text2:    #7da898;
-  --text3:    #4a6b62;
+  --text:     #e6e9f5;
+  --text2:    #8890b8;
+  --text3:    #4a4f73;
   --mono:     'IBM Plex Mono', monospace;
   --sans:     'Inter', sans-serif;
   --radius:   6px;
@@ -388,7 +385,7 @@ header nav { margin-left: auto; display: flex; gap: 0.5rem; align-items: center;
   resize: vertical;
   transition: border-color 0.15s;
 }
-.field-input:focus { outline: none; border-color: var(--accent); background: rgba(0,168,130,0.04); }
+.field-input:focus { outline: none; border-color: var(--accent); background: rgba(79,70,229,0.04); }
 .field-input.mono  { font-family: var(--mono); }
 
 select.field-input {
@@ -519,7 +516,7 @@ select.field-input {
   transition: background 0.1s;
 }
 .custom-select-opt:hover { background: var(--surface2); color: var(--text); }
-.custom-select-opt.selected { color: var(--accent); background: rgba(0,168,130,0.08); }
+.custom-select-opt.selected { color: var(--accent); background: rgba(79,70,229,0.08); }
 
 /* ── Tags ─────────────────────────────────────────────────────────────── */
 .tags-container {
@@ -977,7 +974,7 @@ pre.json-pre {
   display: inline-flex;
   align-items: center;
   background: var(--surface2);
-  border: 1px solid #243530;
+  border: 1px solid #242a45;
   border-radius: 4px;
   overflow: hidden;
 }

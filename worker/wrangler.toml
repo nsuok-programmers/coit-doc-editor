@@ -1,4 +1,4 @@
-name = "coit-doc-editor-worker"
+name = "banner-doc-editor-template-worker"
 main = "src/index.ts"
 compatibility_date = "2024-01-01"
 

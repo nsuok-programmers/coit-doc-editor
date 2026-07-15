@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 
 export default defineConfig({
-  base: '/coit-doc-editor/',
+  base: '/banner-doc-editor-template/',
   build: {
     outDir: "dist",
   },
