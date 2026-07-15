@@ -1,4 +1,4 @@
-# Docs Editor
+# Banner Docs Editor
 
 A web-based documentation/table editor with local autosave and GitHub integration. Users edit table definitions in the browser and submit them as Pull Requests to a separate docs repository.
 
@@ -32,17 +32,7 @@ All config changes below go in your fork.
 
 ### 2. Create the docs repo
 
-Create a new GitHub repository that will receive Pull Requests. It needs this structure:
-
-```
-table-definitions/
-  data/
-    .gitkeep
-  definition/
-    .gitkeep
-```
-
-The `.gitkeep` files are required — Git won't track empty directories, and the worker returns a 404 on `/tables` if these paths don't exist.
+Use the [banner-docs-template](https://github.com/nsuok-programmers/banner-docs-template) repo's **Use this template** button to create a new GitHub repository. This repo will send the pull requests to that repository.
 
 ---
 
